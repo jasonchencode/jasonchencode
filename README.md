@@ -7,5 +7,5 @@ Summer 2026 Ship Integration and Software Testing
 
 ## 🌐 Connect with Me  
 jason.chen@queensu.ca  
-[linkedin](https://www.linkedin.com/in/jason-chen-dev/)  
+[linkedin](https://www.linkedin.com/in/jasonchencode/)  
 [devpost](https://devpost.com/jasonchencode)  
