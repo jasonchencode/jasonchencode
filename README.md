@@ -2,7 +2,7 @@
 
 🎓 Computer Science at Queen’s University, specializing in Software Design  
 
-💫 **Incoming SWE @ Lockheed Martin**    
+💫 **Software Engineer Intern @ Lockheed Martin**    
 Summer 2026 Ship Integration and Software Testing
 
 ## 🌐 Connect with Me  
